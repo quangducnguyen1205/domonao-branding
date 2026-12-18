@@ -1,0 +1,15 @@
+name: Yêu cầu về quyền riêng tư
+description: Câu hỏi hoặc khiếu nại về Chính sách quyền riêng tư của Do Mo Nao Publisher.
+title: "[Quyền riêng tư] "
+labels: ["privacy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issue này công khai. Vui lòng không ghi thông tin cá nhân (email, số điện thoại, mã token...).
+  - type: textarea
+    id: question
+    attributes:
+      label: Câu hỏi hoặc yêu cầu
+    validations:
+      required: true

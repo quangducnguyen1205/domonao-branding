@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư — Do Mo Nao Publisher · Đố Mở Não</title>
+<meta name="description" content="Chính sách quyền riêng tư của Do Mo Nao Publisher, công cụ nội bộ của kênh Đố Mở Não dùng YouTube API Services để đăng video của kênh.">
+<link rel="canonical" href="https://quangducnguyen1205.github.io/domonao-branding/privacy/">
+<meta name="theme-color" content="#0b1730">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Chính sách quyền riêng tư — Do Mo Nao Publisher">
+<meta property="og:url" content="https://quangducnguyen1205.github.io/domonao-branding/privacy/">
+<meta property="og:image" content="https://quangducnguyen1205.github.io/domonao-branding/assets/og-image.jpg">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/domonao-logo.webp" alt="" width="36" height="36">Đố Mở Não</a>
+    <nav class="site-nav" aria-label="Trang">
+      <a href="../">Giới thiệu</a>
+      <a href="./" aria-current="page">Quyền riêng tư</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <h1>Chính sách quyền riêng tư của Do Mo Nao Publisher</h1>
+  <p class="meta">Ứng dụng: <strong><a href="../">Do Mo Nao Publisher</a></strong> · Đơn vị vận hành:
+  chủ kênh YouTube <strong>Đố Mở Não</strong> (<a href="https://www.youtube.com/@domonao">@domonao</a>) ·
+  Có hiệu lực từ ngày 18/12/2026</p>
+
+  <div class="card">
+    <p><strong>Tóm tắt.</strong> Do Mo Nao Publisher là công cụ nội bộ, chỉ chủ kênh Đố Mở Não sử dụng,
+    để đăng video của chính kênh lên YouTube thông qua <strong>YouTube API Services</strong>. Công cụ chỉ
+    đọc những gì cần để xác nhận đúng kênh và kiểm tra các video nó đã đăng. Dữ liệu này không được bán,
+    không dùng cho quảng cáo và không dùng cho mục đích nào khác.</p>
+  </div>
+
+  <h2>Phạm vi áp dụng</h2>
+  <p>Công cụ không cung cấp cho công chúng. Tài khoản Google duy nhất kết nối với công cụ là tài khoản
+  quản lý kênh Đố Mở Não, và dữ liệu duy nhất công cụ xử lý là dữ liệu của kênh đó. Công cụ không xử lý
+  dữ liệu của người xem, người đăng ký hay bất kỳ ai khác.</p>
+
+  <h2>YouTube API Services</h2>
+  <p>Do Mo Nao Publisher sử dụng YouTube API Services. Khi kết nối tài khoản Google với công cụ, chủ tài
+  khoản đồng ý chịu ràng buộc bởi
+  <a href="https://www.youtube.com/t/terms">Điều khoản dịch vụ của YouTube</a>. Cách Google xử lý dữ liệu
+  được mô tả trong <a href="http://www.google.com/policies/privacy">Chính sách quyền riêng tư của Google</a>.</p>
+
+  <h2>Quyền Google được yêu cầu</h2>
+  <p>Khi kết nối, tài khoản Google được yêu cầu cấp đúng hai quyền (OAuth scope):</p>
+  <ul>
+    <li><code>https://www.googleapis.com/auth/youtube.upload</code> — để tải lên video mà chủ kênh đã duyệt;</li>
+    <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — để đọc danh tính kênh đang kết nối
+    và các video trong danh sách tải lên của kênh.</li>
+  </ul>
+  <p>Công cụ không yêu cầu quyền Google nào khác.</p>
+
+  <h2>Dữ liệu được truy cập và mục đích</h2>
+  <ul>
+    <li><strong>Danh tính kênh:</strong> mã kênh, handle và danh sách video tải lên của kênh. Dùng để xác
+    nhận trước mỗi lần đăng rằng tài khoản đang kết nối đúng là kênh Đố Mở Não, và để tìm lại video khi
+    một lượt tải bị ngắt, tránh đăng trùng.</li>
+    <li><strong>Thông tin các video của kênh:</strong> mã video, tiêu đề, mô tả, thẻ, chế độ hiển thị,
+    trạng thái tải lên và xử lý, thời lượng, thời điểm đăng và đường dẫn ảnh thu nhỏ. Dùng để kiểm tra
+    video đã lên YouTube đúng như bản đã duyệt.</li>
+    <li><strong>Mã truy cập (OAuth token)</strong> do Google cấp khi tài khoản đồng ý. Chỉ dùng để thực
+    hiện các yêu cầu nêu trên.</li>
+  </ul>
+  <p>Hành động duy nhất công cụ thực hiện thay mặt tài khoản là <strong>tải lên video mới</strong> với
+  tiêu đề, mô tả, thẻ và chế độ hiển thị đã duyệt. Công cụ không sửa hay xoá video, không đọc bình luận,
+  người đăng ký, lịch sử xem, số liệu phân tích, doanh thu, email, danh bạ hay dữ liệu Google nào khác.</p>
+
+  <h2>Cách sử dụng dữ liệu</h2>
+  <p>Dữ liệu chỉ được dùng để đăng các video đã duyệt của kênh và kiểm tra chúng được đăng đúng. Dữ liệu
+  không được bán, không dùng cho quảng cáo, không dùng để đánh giá tín dụng và không dùng để phát triển,
+  cải thiện hay huấn luyện mô hình trí tuệ nhân tạo hoặc học máy.</p>
+  <p>Việc Do Mo Nao Publisher sử dụng và chuyển giao thông tin nhận được từ Google API tuân thủ
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Chính sách dữ liệu người dùng của Google API Services</a>
+  (Google API Services User Data Policy), bao gồm các yêu cầu về Sử dụng giới hạn (Limited Use).</p>
+
+  <h2>Nơi lưu dữ liệu</h2>
+  <p>Công cụ chạy trên máy tính của chủ kênh. Đố Mở Não không vận hành máy chủ hay backend nào cho công cụ.</p>
+  <ul>
+    <li><strong>Trên máy tính của chủ kênh:</strong> mã truy cập OAuth được lưu trong tệp chỉ tài khoản hệ
+    điều hành chạy công cụ đọc được. Bản ghi của mỗi lần đăng (mã video, mã kênh, tiêu đề, mô tả, thẻ,
+    chế độ hiển thị, trạng thái và thời điểm) cũng được lưu tại đây.</li>
+    <li><strong>Google Drive của chủ kênh:</strong> bản sao các bản ghi đăng video được lưu cùng bản gốc
+    video trong một thư mục thuộc Google Drive của chủ kênh, để khôi phục nếu máy tính gặp sự cố. Công cụ
+    không tạo liên kết chia sẻ và không thay đổi quyền chia sẻ của thư mục này. Drive được kết nối bằng
+    quyền riêng của chủ kênh, tách biệt với hai quyền YouTube nêu trên.</li>
+    <li><strong>Sổ phát hành riêng tư trên GitHub:</strong> mã video, đường dẫn video và trạng thái phát
+    hành của mỗi tập được ghi vào một kho mã nguồn riêng tư của chủ kênh, để theo dõi tập nào đã đăng.
+    Mã truy cập OAuth không bao giờ được lưu vào kho mã nguồn.</li>
+  </ul>
+  <p>Mọi kết nối tới Google API đều qua HTTPS.</p>
+
+  <h2>Chia sẻ dữ liệu</h2>
+  <p>Đố Mở Não không bán, cho thuê hay tiết lộ dữ liệu Google cho bên thứ ba. Dữ liệu chỉ đi qua các dịch
+  vụ chủ kênh dùng để vận hành công cụ:</p>
+  <ul>
+    <li><strong>Google</strong> (YouTube API Services và Google Drive của chủ kênh), như mô tả ở trên;</li>
+    <li><strong>GitHub</strong>, nơi lưu kho mã nguồn và sổ phát hành riêng tư;</li>
+    <li><strong>trợ lý AI</strong> mà chủ kênh dùng để vận hành công cụ và lập kế hoạch nội dung. Theo chỉ
+    dẫn của chủ kênh, các trợ lý này có thể đọc bản ghi đăng video và sổ phát hành nêu trên, chỉ để phục vụ
+    việc đăng và theo dõi video của kênh.</li>
+  </ul>
+  <p>Video của kênh có thể được chủ kênh đăng lại trên nền tảng khác như TikTok. Các tệp video đó do chủ
+  kênh tự sản xuất, không lấy từ Google API, và không kèm dữ liệu Google nào khác.</p>
+
+  <h2>Lưu giữ và xoá dữ liệu</h2>
+  <ul>
+    <li>Mã truy cập OAuth được giữ cho đến khi hết hạn hoặc bị thu hồi. Mỗi lần chạy, công cụ kiểm tra mã
+    còn hiệu lực trước khi gọi YouTube.</li>
+    <li>Bản dựng tạm trên máy được dọn khi YouTube xử lý xong video.</li>
+    <li>Bản ghi đăng video được giữ trong thời gian kênh còn hoạt động, để chủ kênh biết chính xác những gì
+    đã đăng, và được xoá khi không còn cần.</li>
+    <li>Nếu quyền truy cập bị thu hồi và không được cấp lại, chủ kênh xoá mã truy cập và các dữ liệu YouTube
+    API công cụ đã lưu trong vòng 7 ngày.</li>
+  </ul>
+
+  <h2>Cách thu hồi quyền</h2>
+  <p>Có thể thu hồi quyền của Do Mo Nao Publisher bất cứ lúc nào tại trang quản lý quyền truy cập của tài
+  khoản Google:
+  <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>.
+  Sau khi thu hồi, công cụ không thể đọc thông tin kênh hay tải video lên nữa.</p>
+
+  <h2>Trang web này</h2>
+  <p>Các trang này được lưu trữ trên <strong>GitHub Pages</strong>. Như mọi dịch vụ lưu trữ web, GitHub có
+  thể xử lý thông tin kỹ thuật của yêu cầu truy cập (như địa chỉ IP, trình duyệt) để phân phối trang và bảo
+  mật, theo chính sách của GitHub. Trang không đặt cookie, không có analytics, không có nút đăng nhập và
+  không tải script, phông chữ hay hình ảnh từ bên thứ ba.</p>
+
+  <h2>Thay đổi chính sách</h2>
+  <p>Nếu cách công cụ dùng dữ liệu Google thay đổi (thêm quyền, thêm loại dữ liệu hoặc mục đích mới),
+  chính sách này được cập nhật trước khi thay đổi đó được áp dụng, cùng với ngày hiệu lực ở đầu trang.</p>
+
+  <h2 id="lien-he">Liên hệ</h2>
+  <p>Câu hỏi hoặc khiếu nại về quyền riêng tư, vui lòng
+  <a href="https://github.com/quangducnguyen1205/domonao-branding/issues/new?labels=privacy&amp;template=privacy-inquiry.yml"><strong>gửi yêu cầu về quyền riêng tư</strong></a>
+  (trang issue GitHub của website này). Chủ kênh trả lời công khai tại đó.</p>
+  <p class="meta">Vui lòng không đưa thông tin cá nhân vào issue công khai. Không cần thông tin cá nhân để
+  trả lời câu hỏi về chính sách này.</p>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../">Đố Mở Não</a> · <a href="https://www.youtube.com/@domonao">YouTube @domonao</a> ·
+    Chính sách quyền riêng tư · hiệu lực 18/12/2026</p>
+  </div>
+</footer>
+</body>
+</html>
